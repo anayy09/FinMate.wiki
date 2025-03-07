@@ -1,4 +1,4 @@
-# 📌 **Finance Management App - Action Plan**
+# 📌 **FinMate: Finance Management App - Action Plan**
 
 ## **Overview**
 This project aims to develop a **Personal Finance Management System** that helps users track their expenses, analyze spending habits, and get AI-driven financial insights. The system will include features such as secure authentication, transaction tracking, budgeting, AI-powered insights, and financial reports.
@@ -51,7 +51,7 @@ This project aims to develop a **Personal Finance Management System** that helps
 ### **Frontend**
 - **React.js** – Interactive UI
 - **Redux/Zustand** – State Management
-- **Tailwind CSS** – UI Styling
+- **Chakra UI** – UI Styling
 - **D3.js & Plotly.js** – Data Visualization
 
 ### **Backend**
